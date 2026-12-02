@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -65,6 +65,9 @@
     "https://arxiv.org/abs/2611.35062",
     "https://github.com/mem0ai/mem0",
     "https://huggingface.co/blog/allenai/dr-tulu2",
-    "https://arxiv.org/abs/2611.38066"
+    "https://arxiv.org/abs/2611.38066",
+    "https://github.com/aravpanwar/dsmai",
+    "https://huggingface.co/blog/allenai/molmoweb2",
+    "https://arxiv.org/abs/2612.00004"
   ]
 }
