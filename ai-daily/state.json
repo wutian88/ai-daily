@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -72,6 +72,7 @@
     "https://huggingface.co/blog/allenai/molmo3",
     "https://arxiv.org/abs/2612.02471",
     "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
   ]
 }
