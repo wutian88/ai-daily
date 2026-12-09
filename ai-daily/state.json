@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -78,6 +78,8 @@
     "https://huggingface.co/blog/nvidia/autofa",
     "https://arxiv.org/abs/2612.06323",
     "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "https://arxiv.org/abs/2612.08011"
+    "https://arxiv.org/abs/2612.08011",
+    "https://huggingface.co/blog/allenai/specter3",
+    "https://arxiv.org/abs/2612.11759"
   ]
 }
