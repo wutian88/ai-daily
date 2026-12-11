@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -83,6 +83,8 @@
     "https://arxiv.org/abs/2612.11759",
     "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
     "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "https://arxiv.org/abs/2612.13797"
+    "https://arxiv.org/abs/2612.13797",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "https://arxiv.org/abs/2612.15599"
   ]
 }
