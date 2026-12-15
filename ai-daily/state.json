@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -89,6 +89,8 @@
     "https://github.com/MANMAY01-bug/local-llm-chat-ui",
     "https://huggingface.co/blog/color-speech",
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "https://arxiv.org/abs/2612.17398"
+    "https://arxiv.org/abs/2612.17398",
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "https://arxiv.org/abs/2612.19048"
   ]
 }
