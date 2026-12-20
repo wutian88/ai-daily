@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -97,6 +97,7 @@
     "https://arxiv.org/abs/2612.25152",
     "https://huggingface.co/blog/allenai/molmo3-vllm",
     "https://arxiv.org/abs/2612.27260",
-    "https://huggingface.co/blog/qwen4-harness-adapters"
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
   ]
 }
