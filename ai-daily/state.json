@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -105,6 +105,9 @@
     "https://huggingface.co/blog/smolswarm",
     "https://arxiv.org/abs/2612.35591",
     "https://huggingface.co/blog/phonon-small",
-    "https://arxiv.org/abs/2612.37768"
+    "https://arxiv.org/abs/2612.37768",
+    "https://github.com/galinabell/world-machine",
+    "https://huggingface.co/blog/recall-eval",
+    "https://arxiv.org/abs/2612.39780"
   ]
 }
