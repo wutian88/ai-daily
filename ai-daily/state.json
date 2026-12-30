@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-30",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -109,6 +109,7 @@
     "https://github.com/galinabell/world-machine",
     "https://huggingface.co/blog/recall-eval",
     "https://arxiv.org/abs/2612.39780",
-    "https://huggingface.co/blog/agent-evals-on-the-hub"
+    "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "https://arxiv.org/abs/2612.45468"
   ]
 }
