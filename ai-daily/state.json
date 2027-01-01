@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "schema": 2,
   "seen": [
     "https://github.com/langgenius/dify/commit/1f500e52cc30409959b08e19700b8521aaa80c63",
@@ -111,6 +111,8 @@
     "https://arxiv.org/abs/2612.39780",
     "https://huggingface.co/blog/agent-evals-on-the-hub",
     "https://arxiv.org/abs/2612.45468",
-    "https://arxiv.org/abs/2612.47202"
+    "https://arxiv.org/abs/2612.47202",
+    "https://huggingface.co/blog/agentic-resource-discovery",
+    "https://arxiv.org/abs/2612.49216"
   ]
 }
